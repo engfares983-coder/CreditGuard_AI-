@@ -12,7 +12,7 @@ pydantic
 
 pytesseract
 pillow
-opencv-python
+opencv-python-headless
 
 python-dotenv
 python-docx
