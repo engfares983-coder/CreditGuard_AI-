@@ -1,0 +1,12 @@
+.env
+*.env
+CHAT/.env
+
+__pycache__/
+*.pyc
+
+.venv/
+venv/
+
+Dockerfile.txt
+.dockerignore.txt

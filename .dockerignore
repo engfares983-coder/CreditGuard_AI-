@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+*.pyo
+
+.git
+.gitignore
+
+.venv
+venv
+
+ml.ipynb
+application_train.csv
+home-credit-default-risk.zip
+
+*.log
